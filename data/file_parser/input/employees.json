@@ -1,0 +1,17 @@
+
+[
+  {
+    "employee_id": 101,
+    "employee_name": "John",
+    "department": "IT",
+    "salary": 50000,
+    "city": "Kolkata"
+  },
+  {
+    "employee_id": 102,
+    "employee_name": "David",
+    "department": "HR",
+    "salary": 45000,
+    "city": "Delhi"
+  }
+]

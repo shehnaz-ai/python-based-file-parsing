@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+    <employee>
+        <employee_id>101</employee_id>
+        <employee_name>John</employee_name>
+        <department>IT</department>
+        <salary>50000</salary>
+        <city>Kolkata</city>
+    </employee>
+    <employee>
+        <employee_id>102</employee_id>
+        <employee_name>David</employee_name>
+        <department>HR</department>
+        <salary>45000</salary>
+        <city>Delhi</city>
+    </employee>
+</employees>
